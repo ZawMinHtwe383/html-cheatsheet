@@ -1,0 +1,61 @@
+
+git init စတင်သုံးတယ် .git ပေါ်တယ် ပြောင်းလဲမှု မှတ်တမ်းသိမ်းတယ် 
+ls -a ဖိုင်အကုန်ကြည့်
+
+git status အကုန်ကြည့် 
+track and untrack ကို ကြည့်တာ
+
+git add . အကုန်ထည့်တာ
+
+git commit -m "add ဘာညာ" ဖိုင်ထဲကို သိမ်းလိုက်ပါပြီ
+
+git log အရှည်နဲ့ ကြည့်
+git log --oneline အတိုကြည့်တာ
+
+add >>> commit >>> ပြန်ကြည့်
+
+staging area ကနေ ပြန်ဖယ်ချင်ရင် 
+git restore --staged notes.txt(ဖယ်မယ့်ဖိုင်)
+
+env ဖိုင်တွေကို ignore
+.gitignore ထဲမှာ .env pass.txt တို့ကို ဖွက်ထားတာ ဖယ်ထားတာမျိုးပေါ့
+
+
+version နာမည်ပေးတာက
+git tab v1.0
+
+git log --oneline
+
+git checkout (ထည့်ရမယ့် အလုံးရေ) အရင်ဗားရှင်းတွေကို ပြန်သွားတာ 
+
+git checkout -b နာမည် (နာမည် အသစ်ထည့်ရေးပြီး branch ပါပြောင်းတာ)
+git branch (ဘယ်လောက်ခွဲထားလဲ ကြည့်တာ)
+
+
+git merge နာမည်(master မှာ လာပေါင်းမှာ)
+
+git add .
+git commit -m "master with နာမည်"
+
+git branch -d နာမည်( ပေါင်းပြီးသား branch တွေကို ဖျက်ပြစ်တာပါ)
+
+
+online ပေါ်မှာ ချိန်းမယ်
+
+git branch -M main(စက်ထဲက master ကို တူအောင် ချိန်းတာ)
+git remote add origin link
+git push -u orgin main
+
+
+git clone link
+
+
+
+
+
+
+
+
+
+
+
